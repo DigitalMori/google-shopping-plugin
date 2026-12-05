@@ -1,0 +1,19 @@
+{
+  "Default Google product category": "Standard-Google-Produktkategorie",
+  "Optional. Google product category (id or full path) for products that have none, e.g. 1604 or Apparel & Accessories > Clothing.": "Optional. Google-Produktkategorie (ID oder vollständiger Pfad) für Produkte ohne Kategorie, z. B. 1604 oder Apparel & Accessories > Clothing.",
+  "Default brand": "Standardmarke",
+  "Optional. Brand sent for products without one; empty uses the store name.": "Optional. Marke für Produkte ohne Marke; leer verwendet den Shopnamen.",
+  "Include out-of-stock products": "Nicht vorrätige Produkte einbeziehen",
+  "Send products without stock marked as out of stock. Turn it off to leave them out of the feed.": "Produkte ohne Bestand als nicht auf Lager senden. Deaktivieren, um sie aus dem Feed zu lassen.",
+  "See the Google Shopping feed and its problems": "Google-Shopping-Feed und seine Probleme einsehen",
+  "Google Shopping": "Google Shopping",
+  "In Merchant Center add a primary feed with a scheduled fetch of this URL, daily. Keep the URL private.": "Fügen Sie im Merchant Center einen primären Feed mit täglichem geplantem Abruf dieser URL hinzu. Halten Sie die URL geheim.",
+  "Feed URL": "Feed-URL",
+  "Copy": "Kopieren",
+  "Products left out of the feed": "Vom Feed ausgeschlossene Produkte",
+  "products in the feed": "Produkte im Feed",
+  "Google product category": "Google-Produktkategorie",
+  "Google product category for this product (id or full path). Empty uses the default of the plugin settings.": "Google-Produktkategorie für dieses Produkt (ID oder vollständiger Pfad). Leer verwendet den Standard aus den Plugin-Einstellungen.",
+  "Countries to quote shipping for": "Länder für die Versandkosten",
+  "Optional. Country codes separated by commas (e.g. IT, DE, FR). Each item then carries the shipping cost your store would charge for it. Empty leaves shipping to Merchant Center.": "Optional. Ländercodes, durch Komma getrennt (z. B. IT, DE, FR). Jeder Artikel enthält dann die Versandkosten, die Ihr Shop berechnen würde. Leer überlässt den Versand dem Merchant Center."
+}

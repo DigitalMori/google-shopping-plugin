@@ -1,0 +1,19 @@
+{
+  "Default Google product category": "Catégorie de produit Google par défaut",
+  "Optional. Google product category (id or full path) for products that have none, e.g. 1604 or Apparel & Accessories > Clothing.": "Facultatif. Catégorie de produit Google (id ou chemin complet) pour les produits sans catégorie, ex. 1604 ou Apparel & Accessories > Clothing.",
+  "Default brand": "Marque par défaut",
+  "Optional. Brand sent for products without one; empty uses the store name.": "Facultatif. Marque envoyée pour les produits sans marque ; vide utilise le nom de la boutique.",
+  "Include out-of-stock products": "Inclure les produits en rupture de stock",
+  "Send products without stock marked as out of stock. Turn it off to leave them out of the feed.": "Envoie les produits sans stock comme indisponibles. Désactivez pour les exclure du flux.",
+  "See the Google Shopping feed and its problems": "Voir le flux Google Shopping et ses problèmes",
+  "Google Shopping": "Google Shopping",
+  "In Merchant Center add a primary feed with a scheduled fetch of this URL, daily. Keep the URL private.": "Dans Merchant Center, ajoutez un flux principal avec récupération planifiée de cette URL, chaque jour. Gardez l'URL privée.",
+  "Feed URL": "URL du flux",
+  "Copy": "Copier",
+  "Products left out of the feed": "Produits exclus du flux",
+  "products in the feed": "produits dans le flux",
+  "Google product category": "Catégorie de produit Google",
+  "Google product category for this product (id or full path). Empty uses the default of the plugin settings.": "Catégorie de produit Google pour ce produit (id ou chemin complet). Vide utilise celle par défaut des paramètres du plugin.",
+  "Countries to quote shipping for": "Pays pour lesquels indiquer la livraison",
+  "Optional. Country codes separated by commas (e.g. IT, DE, FR). Each item then carries the shipping cost your store would charge for it. Empty leaves shipping to Merchant Center.": "Facultatif. Codes pays séparés par des virgules (ex. IT, DE, FR). Chaque article indique les frais de livraison que votre boutique appliquerait. Vide laisse la livraison à Merchant Center."
+}

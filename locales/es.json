@@ -1,0 +1,19 @@
+{
+  "Default Google product category": "Categoría de producto de Google predeterminada",
+  "Optional. Google product category (id or full path) for products that have none, e.g. 1604 or Apparel & Accessories > Clothing.": "Opcional. Categoría de producto de Google (id o ruta completa) para los productos sin ella, p. ej. 1604 o Apparel & Accessories > Clothing.",
+  "Default brand": "Marca predeterminada",
+  "Optional. Brand sent for products without one; empty uses the store name.": "Opcional. Marca enviada para los productos sin ella; vacío usa el nombre de la tienda.",
+  "Include out-of-stock products": "Incluir productos sin stock",
+  "Send products without stock marked as out of stock. Turn it off to leave them out of the feed.": "Envía los productos sin stock como agotados. Desactívalo para excluirlos del feed.",
+  "See the Google Shopping feed and its problems": "Ver el feed de Google Shopping y sus problemas",
+  "Google Shopping": "Google Shopping",
+  "In Merchant Center add a primary feed with a scheduled fetch of this URL, daily. Keep the URL private.": "En Merchant Center añade un feed principal con recuperación programada de esta URL, a diario. Mantén la URL privada.",
+  "Feed URL": "URL del feed",
+  "Copy": "Copiar",
+  "Products left out of the feed": "Productos excluidos del feed",
+  "products in the feed": "productos en el feed",
+  "Google product category": "Categoría de producto de Google",
+  "Google product category for this product (id or full path). Empty uses the default of the plugin settings.": "Categoría de producto de Google para este producto (id o ruta completa). Vacío usa la predeterminada de los ajustes del plugin.",
+  "Countries to quote shipping for": "Países para los que indicar el envío",
+  "Optional. Country codes separated by commas (e.g. IT, DE, FR). Each item then carries the shipping cost your store would charge for it. Empty leaves shipping to Merchant Center.": "Opcional. Códigos de país separados por comas (p. ej. IT, DE, FR). Cada artículo incluye el coste de envío que aplicaría tu tienda. Vacío deja el envío a Merchant Center."
+}
